@@ -2,6 +2,6 @@
   "jupyter-lite-schema-version": 0,
   "jupyter-config-data": {
     "appName": "xeus-python with threads",
-    "disabledExtensions": ["@jupyterlite/server-extension:service-worker"]
+    "disabledExtensions": ["@jupyterlite/application-extension:service-worker-manager"]
   }
 }
