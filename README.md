@@ -8,6 +8,8 @@ Experimental. The packages come from the emscripten-forge channel
 
 - `environment.yml`: the packages of the kernel.
 - `content/threads.ipynb`: the demo notebook.
+- `content/scipy_threads.ipynb`: scipy with `workers=4` (nearest neighbours,
+  Fourier transforms).
 - `isolate.py`: threads need a cross-origin isolated page; GitHub Pages cannot
   send the headers for that, so a service worker
   ([coi-serviceworker](https://github.com/gzuidhof/coi-serviceworker)) adds them.
