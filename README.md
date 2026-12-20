@@ -12,6 +12,10 @@ Experimental. The packages come from the emscripten-forge channel
   Fourier transforms).
 - `content/r_threads.ipynb`: the R kernel (xeus-r) with threads: a vine
   copula fit with `rvinecopulib`, on one core and on four.
+- `content/js_in_threads.ipynb`: JavaScript in Python threads (`pyjs`): each
+  thread downloads a file with `await js.fetch(...)` in an event loop of its
+  own, and `pyjs.run_sync` in a thread. Waiting for a promise in a thread
+  needs JSPI (Chrome, Edge).
 - `isolate.py`: threads need a cross-origin isolated page; GitHub Pages cannot
   send the headers for that, so a service worker
   ([coi-serviceworker](https://github.com/gzuidhof/coi-serviceworker)) adds them.
@@ -22,5 +26,5 @@ Build and look at it locally:
     pixi run build
     pixi run serve
 
-Known limits: at most 4 threads at the same time (R: 8), no JavaScript calls from
-threads, Chromium-based browsers tested only.
+Known limits: at most 4 threads at the same time (R: 8), a JavaScript object
+only works in the thread that made it, Chromium-based browsers tested only.
