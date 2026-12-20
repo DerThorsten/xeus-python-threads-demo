@@ -9,5 +9,9 @@ dependencies:
   - xeus-python
   - numpy
   - scipy
+  # the R kernel and an R package that uses threads
+  - xeus-r
+  - r-base=4.5
+  - r-rvinecopulib
   # the flavor with threads (the default flavor has none)
   - emscripten-abi=*=pthreads_*
